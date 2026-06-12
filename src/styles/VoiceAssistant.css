@@ -1,0 +1,486 @@
+.voice-screen{
+
+  width: 100%;
+  height: 100vh;
+
+  background:
+  linear-gradient(
+    135deg,
+    #000000,
+    #120000,
+    #000000
+  );
+
+  overflow: hidden;
+
+  position: relative;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Background Glow */
+
+.bg-glow{
+
+  position: absolute;
+
+  width: 900px;
+  height: 900px;
+
+  background:
+  radial-gradient(
+    circle,
+    rgba(255,0,0,0.25),
+    transparent 70%
+  );
+
+  filter: blur(120px);
+
+  animation:
+  glowMove 10s infinite alternate;
+
+  z-index: 0;
+}
+
+@keyframes glowMove{
+
+  0%{
+    transform:
+    translate(-120px,-80px);
+  }
+
+  100%{
+    transform:
+    translate(120px,80px);
+  }
+}
+
+/* Assistant Container */
+
+.assistant-container{
+
+  position: relative;
+
+  z-index: 2;
+
+  text-align: center;
+
+  color: white;
+}
+
+/* Speech Box */
+
+.speech-box{
+
+  background:
+  rgba(255,255,255,0.04);
+
+  border:
+  1px solid rgba(255,0,0,0.2);
+
+  backdrop-filter: blur(25px);
+
+  padding: 25px;
+
+  border-radius: 30px;
+
+  width: 430px;
+
+  margin: auto;
+
+  margin-bottom: 35px;
+
+  box-shadow:
+    0 0 50px rgba(255,0,0,0.15);
+
+  position: relative;
+
+  overflow: hidden;
+}
+
+/* Glass Shine */
+
+.speech-box::before{
+
+  content: "";
+
+  position: absolute;
+
+  top: -100%;
+
+  left: -40%;
+
+  width: 180px;
+  height: 300%;
+
+  background:
+  rgba(255,255,255,0.05);
+
+  transform: rotate(25deg);
+
+  animation:
+  glassShine 5s linear infinite;
+}
+
+@keyframes glassShine{
+
+  0%{
+    left: -50%;
+  }
+
+  100%{
+    left: 150%;
+  }
+}
+
+.speech-box h2{
+
+  color: #ff4d6d;
+
+  margin-bottom: 12px;
+
+  font-size: 38px;
+
+  position: relative;
+
+  z-index: 2;
+}
+
+.speech-box p{
+
+  margin: 10px 0;
+
+  color: #f1f1f1;
+
+  font-size: 19px;
+
+  line-height: 1.6;
+
+  position: relative;
+
+  z-index: 2;
+}
+
+/* Girl Wrapper */
+
+.girl-wrapper{
+
+  position: relative;
+
+  display: inline-block;
+
+  padding: 20px;
+
+  border-radius: 40px;
+
+  background:
+  rgba(255,255,255,0.02);
+
+  border:
+  1px solid rgba(255,0,0,0.1);
+
+  backdrop-filter: blur(20px);
+
+  overflow: hidden;
+
+  box-shadow:
+    0 0 50px rgba(255,0,0,0.15);
+}
+
+/* Hologram Glow */
+
+.girl-wrapper::before{
+
+  content: "";
+
+  position: absolute;
+
+  inset: -30px;
+
+  background:
+  radial-gradient(
+    circle,
+    rgba(255,0,0,0.18),
+    transparent 70%
+  );
+
+  filter: blur(60px);
+
+  z-index: 0;
+}
+
+/* AI Video */
+
+.ai-video{
+
+  width: 420px;
+
+  border-radius: 30px;
+
+  object-fit: cover;
+
+  background: transparent;
+
+  position: relative;
+
+  z-index: 2;
+
+  mix-blend-mode: screen;
+
+  filter:
+    brightness(1.02)
+    contrast(1.05)
+    drop-shadow(
+      0 0 40px
+      rgba(255,0,0,0.5)
+    );
+
+  animation:
+  breathing 5s ease-in-out infinite;
+}
+
+/* Subtle Breathing */
+
+@keyframes breathing{
+
+  0%{
+    transform: scale(1);
+  }
+
+  50%{
+    transform: scale(1.01);
+  }
+
+  100%{
+    transform: scale(1);
+  }
+}
+
+/* Voice Wave */
+
+.voice-wave{
+
+  position: absolute;
+
+  bottom: -10px;
+
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  width: 180px;
+
+  height: 20px;
+
+  background:
+  linear-gradient(
+    90deg,
+    transparent,
+    #ff1744,
+    transparent
+  );
+
+  filter: blur(5px);
+
+  opacity: 0.5;
+
+  z-index: 3;
+}
+
+.voice-wave.active{
+
+  animation:
+  voiceWave 1s infinite;
+}
+
+@keyframes voiceWave{
+
+  0%{
+
+    width: 140px;
+
+    opacity: 0.3;
+  }
+
+  50%{
+
+    width: 280px;
+
+    opacity: 1;
+  }
+
+  100%{
+
+    width: 140px;
+
+    opacity: 0.3;
+  }
+}
+
+/* Assistant Title */
+
+.assistant-title{
+
+  margin-top: 35px;
+
+  font-size: 52px;
+
+  font-weight: 700;
+
+  color: white;
+
+  text-shadow:
+    0 0 20px rgba(255,0,0,0.6);
+
+  letter-spacing: 1px;
+}
+
+/* Loading Text */
+
+.loading-text{
+
+  margin-top: 15px;
+
+  color: #cccccc;
+
+  font-size: 20px;
+
+  letter-spacing: 0.5px;
+}
+
+/* Floating Hearts */
+
+.floating-hearts span{
+
+  position: absolute;
+
+  color:
+  rgba(255,0,0,0.6);
+
+  font-size: 28px;
+
+  animation:
+  floatHeart 12s linear infinite;
+
+  z-index: 1;
+}
+
+.floating-hearts span:nth-child(1){
+
+  left: 8%;
+
+  animation-duration: 8s;
+}
+
+.floating-hearts span:nth-child(2){
+
+  left: 25%;
+
+  animation-duration: 11s;
+}
+
+.floating-hearts span:nth-child(3){
+
+  left: 50%;
+
+  animation-duration: 10s;
+}
+
+.floating-hearts span:nth-child(4){
+
+  left: 75%;
+
+  animation-duration: 13s;
+}
+
+.floating-hearts span:nth-child(5){
+
+  left: 92%;
+
+  animation-duration: 9s;
+}
+
+/* Heart Animation */
+
+@keyframes floatHeart{
+
+  0%{
+
+    bottom: -50px;
+
+    opacity: 0;
+
+    transform:
+    translateX(0)
+    scale(0.7);
+  }
+
+  20%{
+
+    opacity: 1;
+  }
+
+  50%{
+
+    transform:
+    translateX(-20px)
+    scale(1);
+  }
+
+  100%{
+
+    bottom: 120%;
+
+    opacity: 0;
+
+    transform:
+    translateX(40px)
+    scale(1.2);
+  }
+}
+
+/* Mobile Responsive */
+
+@media(max-width:768px){
+
+  .speech-box{
+
+    width: 90%;
+
+    padding: 20px;
+  }
+
+  .speech-box h2{
+
+    font-size: 28px;
+  }
+
+  .speech-box p{
+
+    font-size: 16px;
+  }
+
+  .girl-wrapper{
+
+    padding: 12px;
+  }
+
+  .ai-video{
+
+    width: 280px;
+  }
+
+  .assistant-title{
+
+    font-size: 34px;
+  }
+
+  .loading-text{
+
+    font-size: 16px;
+  }
+}

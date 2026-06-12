@@ -1,0 +1,705 @@
+
+
+/* =========================
+   LOVE PAGE
+========================= */
+
+.love-page{
+
+  position: relative;
+
+  width: 100%;
+  min-height: 100vh;
+
+  overflow: hidden;
+
+  display: flex;
+
+  justify-content: center;
+  align-items: center;
+
+  padding: 20px;
+
+  background:
+  linear-gradient(
+    -45deg,
+    #000000,
+    #120008,
+    #2a0012,
+    #3a0018,
+    #120008,
+    #000000
+  );
+
+  background-size: 400% 400%;
+
+  animation:
+  romanticBG 15s ease infinite;
+
+  font-family: 'Poppins', sans-serif;
+}
+
+/* =========================
+   ANIMATED BACKGROUND
+========================= */
+
+@keyframes romanticBG{
+
+  0%{
+
+    background-position: 0% 50%;
+  }
+
+  25%{
+
+    background-position: 50% 100%;
+  }
+
+  50%{
+
+    background-position: 100% 50%;
+  }
+
+  75%{
+
+    background-position: 50% 0%;
+  }
+
+  100%{
+
+    background-position: 0% 50%;
+  }
+}
+
+.love-page::after{
+
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  background:
+  
+  radial-gradient(
+    circle at 20% 30%,
+    rgba(255,255,255,0.9) 1px,
+    transparent 2px
+  ),
+
+  radial-gradient(
+    circle at 70% 20%,
+    rgba(255,255,255,0.7) 1.5px,
+    transparent 2px
+  ),
+
+  radial-gradient(
+    circle at 40% 80%,
+    rgba(255,255,255,0.8) 1px,
+    transparent 2px
+  ),
+
+  radial-gradient(
+    circle at 90% 60%,
+    rgba(255,255,255,0.7) 1.5px,
+    transparent 2px
+  ),
+
+  radial-gradient(
+    circle at 10% 70%,
+    rgba(255,255,255,0.9) 1px,
+    transparent 2px
+  ),
+
+  radial-gradient(
+    circle at 60% 50%,
+    rgba(255,255,255,0.8) 1px,
+    transparent 2px
+  );
+
+  background-size:
+  300px 300px;
+
+  opacity: 0.7;
+
+  animation:
+  starsMove 40s linear infinite;
+
+  pointer-events: none;
+}
+
+/* =========================
+   STAR MOVEMENT
+========================= */
+
+@keyframes starsMove{
+
+  0%{
+
+    transform:
+    translateY(0px)
+    translateX(0px);
+  }
+
+  50%{
+
+    transform:
+    translateY(-40px)
+    translateX(-20px);
+  }
+
+  100%{
+
+    transform:
+    translateY(-80px)
+    translateX(-40px);
+  }
+}
+.love-page::before{
+
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  background-image:
+  radial-gradient(
+    rgba(255,255,255,0.12) 1px,
+    transparent 1px
+  );
+
+  background-size: 40px 40px;
+
+  opacity: 0.25;
+
+  animation:
+  sparkleMove 20s linear infinite;
+
+  pointer-events: none;
+}
+
+/* PARTICLE MOVE */
+
+@keyframes sparkleMove{
+
+  0%{
+
+    transform:
+    translateY(0px);
+  }
+
+  100%{
+
+    transform:
+    translateY(-120px);
+  }
+}
+
+
+.love-glow{
+
+  animation:
+  glowMove 6s infinite alternate,
+  twinkle 3s infinite ease-in-out;
+}
+
+@keyframes twinkle{
+
+  0%{
+
+    opacity: 0.7;
+  }
+
+  50%{
+
+    opacity: 1;
+  }
+
+  100%{
+
+    opacity: 0.7;
+  }
+}
+.love-glow{
+
+  position: absolute;
+
+  width: 650px;
+  height: 650px;
+
+  background:
+  radial-gradient(
+    circle,
+    rgba(255,0,90,0.18),
+    transparent 70%
+  );
+
+  filter: blur(120px);
+
+  animation:
+  glowMove 6s infinite alternate;
+}
+
+@keyframes glowMove{
+
+  0%{
+
+    transform:
+    translateX(-20px)
+    translateY(-10px);
+  }
+
+  100%{
+
+    transform:
+    translateX(20px)
+    translateY(15px);
+  }
+}
+
+/* =========================
+   STATIC HEARTS
+========================= */
+
+.floating-love span{
+
+  position: absolute;
+
+  font-size: 26px;
+
+  opacity: 0.85;
+}
+
+/* HEART POSITIONS */
+
+.floating-love span:nth-child(1){
+
+  left: 14%;
+  top: 22%;
+}
+
+.floating-love span:nth-child(2){
+
+  right: 15%;
+  top: 18%;
+}
+
+.floating-love span:nth-child(3){
+
+  left: 20%;
+  bottom: 18%;
+}
+
+.floating-love span:nth-child(4){
+
+  right: 18%;
+  bottom: 20%;
+}
+
+/* =========================
+   BACK BUTTON
+========================= */
+
+.back-btn{
+
+  position: absolute;
+
+  top: 30px;
+  left: 30px;
+
+  padding: 14px 32px;
+
+  border: none;
+
+  border-radius: 50px;
+
+  background:
+  linear-gradient(
+    135deg,
+    #ff2e63,
+    #ff4d88
+  );
+
+  color: white;
+
+  font-size: 16px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  z-index: 10;
+
+  transition: 0.4s;
+
+  box-shadow:
+  0 10px 35px rgba(255,0,90,0.35);
+}
+
+.back-btn:hover{
+
+  transform:
+  translateY(-4px)
+  scale(1.05);
+
+  box-shadow:
+  0 15px 45px rgba(255,0,90,0.45);
+}
+
+/* =========================
+   CLOSED LETTER BOX
+========================= */
+
+.closed-letter{
+
+  position: relative;
+
+  width: 400px;
+  height: 470px;
+
+  border-radius: 35px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+
+  background:
+  linear-gradient(
+    135deg,
+    rgba(12,12,12,0.96),
+    rgba(35,0,15,0.94)
+  );
+
+  border:
+  1px solid rgba(255,255,255,0.06);
+
+  backdrop-filter: blur(25px);
+
+  box-shadow:
+  0 20px 60px rgba(0,0,0,0.65),
+  0 0 45px rgba(255,0,90,0.15);
+
+  overflow: hidden;
+}
+
+/* GLOW */
+
+.closed-letter::before{
+
+  content: "";
+
+  position: absolute;
+
+  width: 350px;
+  height: 350px;
+
+  background:
+  radial-gradient(
+    circle,
+    rgba(255,0,90,0.15),
+    transparent 70%
+  );
+
+  top: -120px;
+  right: -100px;
+
+  border-radius: 50%;
+}
+
+/* =========================
+   HEART BUTTON
+========================= */
+
+.heart-btn button{
+
+  position: relative;
+
+  z-index: 2;
+
+  width: 130px;
+  height: 130px;
+
+  border-radius: 50%;
+
+  border: none;
+
+  background:
+  linear-gradient(
+    135deg,
+    #ff2e63,
+    #ff4d88
+  );
+
+  color: white;
+
+  font-size: 55px;
+
+  cursor: pointer;
+
+  transition: 0.4s;
+
+  box-shadow:
+  0 10px 40px rgba(255,0,90,0.4);
+
+  animation:
+  heartbeat 1.5s infinite;
+}
+
+.heart-btn button:hover{
+
+  transform:
+  scale(1.08);
+}
+
+@keyframes heartbeat{
+
+  0%{
+    transform: scale(1);
+  }
+
+  50%{
+    transform: scale(1.08);
+  }
+
+  100%{
+    transform: scale(1);
+  }
+}
+
+/* =========================
+   CLOSED LETTER TEXT
+========================= */
+
+.closed-letter h2{
+
+  position: relative;
+
+  z-index: 2;
+
+  margin-top: 35px;
+
+  color: white;
+
+  font-size: 36px;
+
+  font-family: serif;
+}
+
+.closed-letter p{
+
+  position: relative;
+
+  z-index: 2;
+
+  margin-top: 15px;
+
+  color: rgba(255,255,255,0.7);
+
+  font-size: 17px;
+
+  line-height: 1.8;
+
+  max-width: 250px;
+}
+
+/* =========================
+   OPEN LETTER
+========================= */
+
+.open-letter{
+
+  animation:
+  fadeIn 1s ease;
+}
+
+/* =========================
+   PAPER
+========================= */
+
+.paper{
+
+  position: relative;
+
+  width: 760px;
+
+  min-height: 560px;
+
+  padding: 70px 65px;
+
+  border-radius: 28px;
+
+  background:
+  linear-gradient(
+    135deg,
+    #fffaf5,
+    #f6e7d8
+  );
+
+  box-shadow:
+  0 25px 60px rgba(0,0,0,0.45);
+
+  transform:
+  rotate(-1.5deg);
+
+  overflow: hidden;
+}
+
+/* PAPER LINES */
+
+.paper::before{
+
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  background:
+  repeating-linear-gradient(
+    transparent,
+    transparent 31px,
+    rgba(0,0,0,0.035) 32px
+  );
+
+  pointer-events: none;
+}
+
+/* =========================
+   PAPER TITLE
+========================= */
+
+.paper h1{
+
+  position: relative;
+
+  z-index: 2;
+
+  font-size: 54px;
+
+  color: #9b0000;
+
+  margin-bottom: 40px;
+
+  font-family: cursive;
+
+  text-align: center;
+}
+
+/* =========================
+   LETTER CONTENT
+========================= */
+
+.paper p{
+
+  position: relative;
+
+  z-index: 2;
+
+  font-size: 26px;
+
+  line-height: 2.2;
+
+  color: #4b2c20;
+
+  font-family: cursive;
+
+  text-align: left;
+}
+
+/* =========================
+   SIGNATURE
+========================= */
+
+.paper span{
+
+  position: relative;
+
+  z-index: 2;
+
+  display: block;
+
+  margin-top: 55px;
+
+  font-size: 30px;
+
+  color: #9b0000;
+
+  font-family: cursive;
+}
+
+/* =========================
+   FADE ANIMATION
+========================= */
+
+@keyframes fadeIn{
+
+  from{
+
+    opacity: 0;
+
+    transform:
+    scale(0.9);
+  }
+
+  to{
+
+    opacity: 1;
+
+    transform:
+    scale(1);
+  }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:768px){
+
+  .paper{
+
+    width: 95%;
+
+    padding: 40px 28px;
+
+    transform: rotate(0deg);
+  }
+
+  .paper h1{
+
+    font-size: 34px;
+
+    margin-bottom: 30px;
+  }
+
+  .paper p{
+
+    font-size: 18px;
+
+    line-height: 1.9;
+  }
+
+  .paper span{
+
+    font-size: 24px;
+  }
+
+  .closed-letter{
+
+    width: 90%;
+
+    height: 430px;
+  }
+
+  .closed-letter h2{
+
+    font-size: 30px;
+  }
+
+}

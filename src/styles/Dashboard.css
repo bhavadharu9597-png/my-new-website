@@ -1,0 +1,518 @@
+/* Dashboard */
+
+.dashboard{
+
+  width: 100%;
+  min-height: 100vh;
+
+  background:
+  linear-gradient(
+    135deg,
+    #000000,
+    #140000,
+    #000000
+  );
+
+  overflow-x: hidden;
+
+  overflow-y: auto;
+
+  position: relative;
+
+  padding: 40px 20px;
+
+  font-family: 'Poppins', sans-serif;
+
+  color: white;
+}
+
+/* Background Glow */
+
+.dashboard-glow{
+
+  position: absolute;
+
+  width: 1000px;
+  height: 1000px;
+
+  background:
+  radial-gradient(
+    circle,
+    rgba(255,0,0,0.18),
+    transparent 70%
+  );
+
+  filter: blur(120px);
+
+  top: -300px;
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  z-index: 0;
+
+  animation:
+  glowMove 8s infinite alternate;
+}
+
+@keyframes glowMove{
+
+  0%{
+    transform:
+    translateX(-50%)
+    scale(1);
+  }
+
+  100%{
+    transform:
+    translateX(-45%)
+    scale(1.15);
+  }
+}
+
+/* Countdown Box */
+
+.countdown-box{
+
+  position: relative;
+
+  z-index: 2;
+
+  text-align: center;
+
+  padding: 45px;
+
+  border-radius: 35px;
+
+  background:
+  rgba(255,255,255,0.04);
+
+  border:
+  1px solid rgba(255,0,0,0.2);
+
+  backdrop-filter: blur(20px);
+
+  margin-bottom: 70px;
+
+  box-shadow:
+  0 0 50px rgba(255,0,0,0.15);
+
+  animation:
+  glowPulse 3s infinite alternate;
+}
+
+.countdown-box h2{
+
+  font-size: 30px;
+
+  color: #ff8fa3;
+
+  margin-bottom: 20px;
+}
+
+.countdown-box h1{
+
+  font-size: 85px;
+
+  color: white;
+
+  margin-bottom: 20px;
+
+  text-shadow:
+  0 0 30px rgba(255,0,0,0.6);
+}
+
+.countdown-box p{
+
+  font-size: 22px;
+
+  color: #ddd;
+}
+
+/* Glow Pulse */
+
+@keyframes glowPulse{
+
+  0%{
+
+    box-shadow:
+    0 0 30px rgba(255,0,0,0.1);
+  }
+
+  100%{
+
+    box-shadow:
+    0 0 70px rgba(255,0,0,0.35);
+  }
+}
+
+/* Birthday Reveal */
+
+.birthday-reveal{
+
+  position: relative;
+
+  z-index: 2;
+
+  text-align: center;
+
+  padding: 45px;
+
+  border-radius: 35px;
+
+  background:
+  rgba(255,255,255,0.05);
+
+  border:
+  1px solid rgba(255,0,0,0.2);
+
+  backdrop-filter: blur(20px);
+
+  margin-bottom: 70px;
+
+  animation:
+  birthdayGlow 2s infinite alternate;
+}
+
+@keyframes birthdayGlow{
+
+  0%{
+
+    box-shadow:
+    0 0 35px rgba(255,0,0,0.2);
+  }
+
+  100%{
+
+    box-shadow:
+    0 0 80px rgba(255,0,0,0.5);
+  }
+}
+
+.birthday-reveal h1{
+
+  font-size: 72px;
+
+  color: white;
+
+  margin-bottom: 20px;
+
+  text-shadow:
+  0 0 35px rgba(255,0,0,0.7);
+}
+
+.birthday-reveal p{
+
+  font-size: 24px;
+
+  color: #eee;
+
+  margin-bottom: 35px;
+}
+
+/* Birthday Video */
+
+.birthday-video{
+
+  width: 100%;
+
+  max-width: 950px;
+
+  border-radius: 35px;
+
+  box-shadow:
+  0 0 60px rgba(255,0,0,0.4);
+}
+
+/* Top Section */
+
+.top-section{
+
+  position: relative;
+
+  z-index: 2;
+
+  text-align: center;
+
+  margin-bottom: 70px;
+}
+
+.top-section h1{
+
+  font-size: 65px;
+
+  color: white;
+
+  text-shadow:
+  0 0 25px rgba(255,0,0,0.5);
+
+  margin-bottom: 15px;
+}
+
+.top-section p{
+
+  font-size: 24px;
+
+  color: #ddd;
+}
+
+/* Dashboard Grid */
+
+.dashboard-grid{
+
+  position: relative;
+
+  z-index: 2;
+
+  display: grid;
+
+  grid-template-columns:
+  repeat(auto-fit,minmax(280px,1fr));
+
+  gap: 35px;
+
+  max-width: 1300px;
+
+  margin: auto;
+}
+
+/* Dashboard Cards */
+
+.dashboard-card{
+
+  background:
+  rgba(255,255,255,0.05);
+
+  border:
+  1px solid rgba(255,0,0,0.15);
+
+  border-radius: 35px;
+
+  padding: 35px;
+
+  backdrop-filter: blur(20px);
+
+  transition: 0.5s;
+
+  box-shadow:
+  0 0 35px rgba(255,0,0,0.08);
+
+  overflow: hidden;
+
+  position: relative;
+}
+
+/* Hover Effect */
+
+.dashboard-card:hover{
+
+  transform:
+  translateY(-12px)
+  scale(1.02);
+
+  box-shadow:
+  0 0 55px rgba(255,0,0,0.3);
+}
+
+/* Card Shine */
+
+.dashboard-card::before{
+
+  content: "";
+
+  position: absolute;
+
+  top: -100%;
+
+  left: -50%;
+
+  width: 180px;
+  height: 300%;
+
+  background:
+  rgba(255,255,255,0.05);
+
+  transform: rotate(25deg);
+
+  animation:
+  shine 6s linear infinite;
+}
+
+@keyframes shine{
+
+  0%{
+    left: -50%;
+  }
+
+  100%{
+    left: 150%;
+  }
+}
+
+/* Card Heading */
+
+.dashboard-card h2{
+
+  font-size: 30px;
+
+  color: #ff4d6d;
+
+  margin-bottom: 20px;
+
+  position: relative;
+
+  z-index: 2;
+}
+
+/* Card Text */
+
+.dashboard-card p{
+
+  font-size: 19px;
+
+  color: #eee;
+
+  line-height: 1.7;
+
+  position: relative;
+
+  z-index: 2;
+}
+
+/* Buttons */
+
+.dashboard-card button{
+
+  margin-top: 25px;
+
+  padding: 15px 30px;
+
+  border: none;
+
+  border-radius: 50px;
+
+  background:
+  linear-gradient(
+    90deg,
+    #ff1744,
+    #ff4d6d
+  );
+
+  color: white;
+
+  font-size: 16px;
+
+  cursor: pointer;
+
+  transition: 0.4s;
+
+  position: relative;
+
+  z-index: 2;
+
+  box-shadow:
+  0 0 25px rgba(255,0,0,0.25);
+}
+
+.dashboard-card button:hover{
+
+  transform:
+  scale(1.08);
+
+  box-shadow:
+  0 0 45px rgba(255,0,0,0.5);
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+  .dashboard{
+
+    padding: 25px 15px;
+  }
+
+  .countdown-box{
+
+    padding: 30px 20px;
+  }
+
+  .countdown-box h1{
+
+    font-size: 42px;
+  }
+
+  .countdown-box h2{
+
+    font-size: 22px;
+  }
+
+  .countdown-box p{
+
+    font-size: 16px;
+  }
+
+  .birthday-reveal h1{
+
+    font-size: 42px;
+  }
+
+  .birthday-reveal p{
+
+    font-size: 18px;
+  }
+
+  .top-section h1{
+
+    font-size: 40px;
+  }
+
+  .top-section p{
+
+    font-size: 18px;
+  }
+
+  .dashboard-card{
+
+    padding: 25px;
+  }
+
+  .dashboard-card h2{
+
+    font-size: 24px;
+  }
+
+  .dashboard-card p{
+
+    font-size: 16px;
+  }
+
+  .birthday-video{
+
+    border-radius: 20px;
+  }
+}
+.daily-update-btn{
+  margin-top: 25px;
+  padding: 14px 30px;
+  border: none;
+  border-radius: 40px;
+  background: linear-gradient(
+    135deg,
+    #ff004c,
+    #ff4f81
+  );
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.4s ease;
+  box-shadow:
+    0 0 20px rgba(255,0,76,0.5);
+}
+
+.daily-update-btn:hover{
+  transform: scale(1.08);
+  box-shadow:
+    0 0 35px rgba(255,0,76,0.8);
+}

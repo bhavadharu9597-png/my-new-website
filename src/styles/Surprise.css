@@ -1,0 +1,212 @@
+.surprise-page{
+
+  position: relative;
+
+  width: 100%;
+  min-height: 100vh;
+
+  overflow: hidden;
+
+  display: flex;
+
+  justify-content: center;
+  align-items: center;
+
+  padding: 20px;
+
+  background:
+  linear-gradient(
+    135deg,
+    #000000,
+    #120008,
+    #2a0012,
+    #000000
+  );
+
+  font-family: 'Poppins', sans-serif;
+}
+
+/* GLOW */
+
+.surprise-glow{
+
+  position: absolute;
+
+  width: 650px;
+  height: 650px;
+
+  background:
+  radial-gradient(
+    circle,
+    rgba(255,0,90,0.18),
+    transparent 70%
+  );
+
+  filter: blur(120px);
+}
+
+/* BACK BUTTON */
+
+.back-btn{
+
+  position: absolute;
+
+  top: 30px;
+  left: 30px;
+
+  padding: 14px 30px;
+
+  border: none;
+
+  border-radius: 50px;
+
+  background:
+  linear-gradient(
+    135deg,
+    #ff2e63,
+    #ff4d88
+  );
+
+  color: white;
+
+  font-size: 16px;
+
+  cursor: pointer;
+
+  z-index: 10;
+}
+
+/* LOCKED BOX */
+
+.locked-box{
+
+  width: 500px;
+
+  padding: 70px 40px;
+
+  border-radius: 35px;
+
+  text-align: center;
+
+  background:
+  linear-gradient(
+    135deg,
+    rgba(12,12,12,0.96),
+    rgba(35,0,15,0.94)
+  );
+
+  border:
+  1px solid rgba(255,255,255,0.06);
+
+  box-shadow:
+  0 20px 60px rgba(0,0,0,0.65),
+  0 0 45px rgba(255,0,90,0.15);
+}
+
+/* LOCK */
+
+.lock-icon{
+
+  font-size: 90px;
+
+  margin-bottom: 25px;
+
+  animation:
+  pulseLock 2s infinite;
+}
+
+@keyframes pulseLock{
+
+  0%{
+    transform: scale(1);
+  }
+
+  50%{
+    transform: scale(1.08);
+  }
+
+  100%{
+    transform: scale(1);
+  }
+}
+
+/* TEXT */
+
+.locked-box h1{
+
+  color: white;
+
+  font-size: 46px;
+
+  margin-bottom: 20px;
+
+  font-family: serif;
+}
+
+.locked-box p{
+
+  color: rgba(255,255,255,0.75);
+
+  font-size: 20px;
+
+  line-height: 1.8;
+}
+
+/* VIDEO BOX */
+
+.video-box{
+
+  width: 900px;
+
+  padding: 50px;
+
+  border-radius: 35px;
+
+  text-align: center;
+
+  background:
+  linear-gradient(
+    135deg,
+    rgba(12,12,12,0.96),
+    rgba(35,0,15,0.94)
+  );
+
+  border:
+  1px solid rgba(255,255,255,0.06);
+
+  box-shadow:
+  0 20px 60px rgba(0,0,0,0.65),
+  0 0 45px rgba(255,0,90,0.15);
+}
+
+.video-box h1{
+
+  color: white;
+
+  font-size: 54px;
+
+  margin-bottom: 15px;
+
+  font-family: serif;
+}
+
+.video-box p{
+
+  color: rgba(255,255,255,0.75);
+
+  margin-bottom: 35px;
+
+  font-size: 18px;
+}
+
+/* VIDEO */
+
+.birthday-video{
+
+  width: 100%;
+
+  border-radius: 25px;
+
+  box-shadow:
+  0 20px 50px rgba(0,0,0,0.45);
+}
