@@ -12,7 +12,7 @@ const Surprise = () => {
   /* BIRTHDAY */
 
   const birthday =
-    new Date("2026-08-06T00:00:00");
+    new Date("2026-08-06T00:00:00"); 
 
   const today =
     new Date();
